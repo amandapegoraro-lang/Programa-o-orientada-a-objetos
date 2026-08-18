@@ -1,0 +1,14 @@
+C:\Users\52592352821\Desktop\Workspace#\C#\Atividade-1\bin\Debug\net9.0\Atividade-1.exe
+C:\Users\52592352821\Desktop\Workspace#\C#\Atividade-1\bin\Debug\net9.0\Atividade-1.deps.json
+C:\Users\52592352821\Desktop\Workspace#\C#\Atividade-1\bin\Debug\net9.0\Atividade-1.runtimeconfig.json
+C:\Users\52592352821\Desktop\Workspace#\C#\Atividade-1\bin\Debug\net9.0\Atividade-1.dll
+C:\Users\52592352821\Desktop\Workspace#\C#\Atividade-1\bin\Debug\net9.0\Atividade-1.pdb
+C:\Users\52592352821\Desktop\Workspace#\C#\Atividade-1\obj\Debug\net9.0\Atividade-1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\52592352821\Desktop\Workspace#\C#\Atividade-1\obj\Debug\net9.0\Atividade-1.AssemblyInfoInputs.cache
+C:\Users\52592352821\Desktop\Workspace#\C#\Atividade-1\obj\Debug\net9.0\Atividade-1.AssemblyInfo.cs
+C:\Users\52592352821\Desktop\Workspace#\C#\Atividade-1\obj\Debug\net9.0\Atividade-1.csproj.CoreCompileInputs.cache
+C:\Users\52592352821\Desktop\Workspace#\C#\Atividade-1\obj\Debug\net9.0\Atividade-1.dll
+C:\Users\52592352821\Desktop\Workspace#\C#\Atividade-1\obj\Debug\net9.0\refint\Atividade-1.dll
+C:\Users\52592352821\Desktop\Workspace#\C#\Atividade-1\obj\Debug\net9.0\Atividade-1.pdb
+C:\Users\52592352821\Desktop\Workspace#\C#\Atividade-1\obj\Debug\net9.0\Atividade-1.genruntimeconfig.cache
+C:\Users\52592352821\Desktop\Workspace#\C#\Atividade-1\obj\Debug\net9.0\ref\Atividade-1.dll
